@@ -66,6 +66,10 @@ Rectangle area: 20
 Circle area: 28.274333882308138
 ```
 
+### Result
+
+The program executes successfully and produces the expected output.
+
 ---
 
 ## 2. Encapsulation
@@ -104,6 +108,10 @@ rectangle.display()
 Length: 10
 Breadth: 5
 ```
+
+### Result
+
+The program executes successfully and produces the expected output.
 
 ---
 
@@ -147,6 +155,10 @@ fish
 shark
 ```
 
+### Result
+
+The program executes successfully and produces the expected output.
+
 ---
 
 ## 4. Operator Overloading
@@ -185,6 +197,10 @@ print(ob1 < ob2)
 ```text
 ob1 is less than ob2
 ```
+
+### Result
+
+The program executes successfully and produces the expected output.
 
 ---
 
@@ -237,3 +253,7 @@ Green
 Fruit
 Yellow
 ```
+
+### Result
+
+The program executes successfully and produces the expected output.
